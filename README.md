@@ -1,6 +1,6 @@
 ![git logo](images/git.png)
 
-# Intro to Git Workshop
+# Intro to Git Workshop - test a commit using gitlab +
 
 ### Course Created by:  [Reshama Shaikh](https://reshamas.github.io) | [@reshamas](https://twitter.com/reshamas)
 
