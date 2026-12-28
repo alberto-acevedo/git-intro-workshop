@@ -6,7 +6,7 @@
 
 ---
 
-### Installation
+### Installation2
 This workshop covers Git CLI (command line interface, *not Git GUI*).  
 
 ### Pre-workshop Preparation
